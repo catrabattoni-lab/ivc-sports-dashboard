@@ -1,0 +1,190 @@
+/* ============================================
+   ESTILOS PERSONALIZADOS
+   Dashboard IA Deportivo - Módulo 9
+   ============================================ */
+
+/* === VARIABLES GLOBALES === */
+:root {
+    --primary-color: #2C3E50;
+    --secondary-color: #18BC9C;
+    --success-color: #18BC9C;
+    --danger-color: #E74C3C;
+    --warning-color: #F39C12;
+    --info-color: #3498DB;
+    --light-color: #ECF0F1;
+    --dark-color: #2C3E50;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === ESTILOS GENERALES === */
+body {
+    font-family: var(--font-family);
+    background-color: #f8f9fa;
+}
+
+/* === NAVBAR === */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* === CARDS === */
+.custom-card {
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* === TÍTULOS === */
+.page-title {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* === BOTONES === */
+.btn-custom {
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* === SPINNERS === */
+.loading-spinner {
+    text-align: center;
+    padding: 50px;
+}
+
+/* === ALERTAS === */
+.custom-alert {
+    border-radius: 8px;
+    border-left: 4px solid;
+}
+
+.custom-alert.alert-success {
+    border-left-color: var(--success-color);
+}
+
+.custom-alert.alert-danger {
+    border-left-color: var(--danger-color);
+}
+
+.custom-alert.alert-warning {
+    border-left-color: var(--warning-color);
+}
+
+.custom-alert.alert-info {
+    border-left-color: var(--info-color);
+}
+
+/* === GRÁFICOS === */
+.graph-container {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* === TABLAS === */
+.custom-table {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.custom-table thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.custom-table tbody tr:hover {
+    background-color: var(--light-color);
+}
+
+/* === FOOTER === */
+.footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: var(--dark-color);
+    color: white;
+    text-align: center;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .custom-card {
+        margin-bottom: 15px;
+    }
+}
+
+/* === ANIMACIONES === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* === BADGES === */
+.custom-badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* === LOADING OVERLAY === */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
